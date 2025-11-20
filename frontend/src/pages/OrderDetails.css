@@ -1,0 +1,13 @@
+.cancel-order-button {
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cancel-order-button:hover {
+  background-color: #c0392b;
+}
